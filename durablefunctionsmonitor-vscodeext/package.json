@@ -346,7 +346,7 @@
         "@types/vscode": "^1.39.0",
         "@vscode/test-electron": "^2.3.5",
         "@vscode/vsce": "^2.26.1",
-        "glob": "^7.1.4",
+        "glob": "^14.0.6",
         "mocha": "^10.0.0",
         "tslint": "^5.12.1",
         "typescript": "^4.4.4"
